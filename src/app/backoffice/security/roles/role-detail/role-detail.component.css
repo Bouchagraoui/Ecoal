@@ -1,0 +1,95 @@
+.role-detail-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  max-width: 700px;
+  margin: 40px auto;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #2e3862;
+  text-align: center;
+  flex: 1;
+}
+
+.card {
+  background: #f8f9fc;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+  border-left: 5px solid #ff6136;
+}
+
+.card h3 {
+  color: #2e3862;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin: 6px 0;
+}
+
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+li {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.edit-btn {
+  background: linear-gradient(90deg, #ff6136, #ff8a5a);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-btn:hover {
+  background: #ff8a5a;
+}
+
+.back-btn {
+  background: #2e3862;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #3f4a75;
+}
+
+.message {
+  text-align: center;
+  color: #2e3862;
+  margin-top: 10px;
+}
+
+.loading {
+  text-align: center;
+  color: #ff6136;
+}

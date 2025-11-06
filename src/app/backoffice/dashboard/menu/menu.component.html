@@ -1,0 +1,24 @@
+<div class="menu-container">
+  <h2 class="menu-title">📋 Menu du Tableau de Bord</h2>
+
+  <!-- ⏳ Loading / Messages -->
+  <div *ngIf="loading" class="loading">Chargement des modules...</div>
+  <p *ngIf="message && !loading" class="message">{{ message }}</p>
+
+  <!-- 🧩 Grille de cartes -->
+  <div class="menu-grid" *ngIf="!loading">
+    <div
+      class="menu-card"
+      *ngFor="let item of menuItems"
+      [style.borderTopColor]="item.color"
+    >
+      <div class="icon" [style.color]="item.color">{{ item.icon }}</div>
+      <h3>{{ item.title }}</h3>
+    </div>
+  </div>
+
+  <!-- 📊 Composant Analytics directement intégré -->
+  <div class="analytics-section">
+    <app-analytics></app-analytics>
+  </div>
+</div>

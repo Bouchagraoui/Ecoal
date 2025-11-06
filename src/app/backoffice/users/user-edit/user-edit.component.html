@@ -1,0 +1,75 @@
+<div class="user-edit-container" *ngIf="!loading && user">
+  <div class="header">
+    <button class="back-btn" (click)="goBack()">↩️ Retour</button>
+    <h2>✏️ Modifier l'utilisateur</h2>
+  </div>
+
+  <form (ngSubmit)="update()">
+    <!-- 👤 Nom complet du staff -->
+    <div class="form-group">
+      <label>Nom complet :</label>
+      <input
+        type="text"
+        [(ngModel)]="user.staffFullName"
+        name="staffFullName"
+        readonly
+        placeholder="Nom complet de l'utilisateur"
+      />
+    </div>
+
+    
+    
+
+    <!-- 📧 Email -->
+    <div class="form-group">
+      <label>Email :</label>
+      <input
+        type="email"
+        [(ngModel)]="user.email"
+        name="email"
+        required
+        placeholder="exemple@entreprise.com"
+      />
+    </div>
+
+    <!-- 🎭 Rôle -->
+    <div class="form-group">
+      <label>Rôle :</label>
+      <select [(ngModel)]="user.roleName" name="roleName" required>
+        <option value="" disabled>-- Sélectionner un rôle --</option>
+        <option *ngFor="let r of roles" [value]="r.name">{{ r.name }}</option>
+      </select>
+    </div>
+
+
+    <!-- ⚙️ Statut -->
+    <div class="form-group">
+      <label>Statut :</label>
+      <select [(ngModel)]="user.status" name="status">
+        <option *ngFor="let s of statuses" [value]="s">{{ s }}</option>
+      </select>
+    </div>
+
+    <!-- ✅ Email confirmé -->
+    <div class="form-group checkbox">
+      <label>
+        <input
+          type="checkbox"
+          [(ngModel)]="user.emailConfirmed"
+          name="emailConfirmed"
+        />
+        Email confirmé
+      </label>
+    </div>
+
+    <!-- 🔘 Boutons -->
+    <div class="buttons">
+      <button type="submit" class="save-btn">💾 Enregistrer</button>
+      <button type="button" class="cancel-btn" (click)="goBack()">❌ Annuler</button>
+    </div>
+  </form>
+
+  <p *ngIf="message" class="message">{{ message }}</p>
+</div>
+
+<div *ngIf="loading" class="loading">Chargement de l'utilisateur...</div>

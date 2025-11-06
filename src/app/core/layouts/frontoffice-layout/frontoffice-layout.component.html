@@ -1,0 +1,21 @@
+<header class="navbar">
+  <h2>👤 Espace Client</h2>
+  <nav>
+
+    
+    <a routerLink="/frontoffice/dashboard-client">🏠 Tableau de bord</a>
+    <a routerLink="/frontoffice/users">👥 Mes données</a>
+
+
+    <!-- ✅ Bouton de déconnexion fonctionnel
+    <a (click)="getUserInfo()">👤 Mon profil</a>
+    <a (click)="refresh()">🔁 Rafraîchir token</a>
+    <a (click)="openChangePassword()">🔐 Changer mot de passe</a>
+    <a (click)="logout()">🚪 Déconnexion</a> -->
+  </nav>
+</header>
+
+<main class="front-content">
+  <h3 *ngIf="user">Bienvenue, {{ user.username }} 👋</h3>
+  <router-outlet></router-outlet>
+</main>

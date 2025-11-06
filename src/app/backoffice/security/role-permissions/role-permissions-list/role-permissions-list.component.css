@@ -1,0 +1,201 @@
+/* 🌐 Conteneur principal */
+.role-permissions-container {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 2rem 2.5rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* 🧩 Titre */
+.role-permissions-container h2 {
+  font-size: 1.8rem;
+  color: #2e3862;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.8rem;
+}
+
+/* 🔹 Formulaire */
+.form-group {
+  margin-bottom: 1.8rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #2e3862;
+  margin-bottom: 0.5rem;
+}
+
+select {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  font-size: 1rem;
+  color: #333;
+  background-color: #f9fafb;
+  transition: 0.2s ease;
+}
+
+select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 4px rgba(59, 130, 246, 0.5);
+}
+
+/* 🧾 Table de permissions */
+.permissions-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.permissions-table th,
+.permissions-table td {
+  text-align: center;
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.permissions-table th {
+  background-color: #2e3862;
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.permissions-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.permissions-table tr:hover {
+  background-color: #eef3ff;
+  transition: background-color 0.3s;
+}
+
+/* 🔘 Checkbox stylée */
+.permissions-table input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #3b82f6;
+}
+
+/* 💾 Bouton Save */
+.save-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.8rem;
+  background-color: #3b82f6;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.25s ease;
+}
+
+.save-btn:hover {
+  background-color: #2e6fe0;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 6px rgba(59, 130, 246, 0.3);
+}
+
+/* ⏳ Message / Loading */
+.loading,
+.message {
+  text-align: center;
+  color: #2e3862;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.loading::before {
+  content: "⏳ ";
+}
+
+/* 🪶 Message d’état */
+.message {
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+/* 🧱 Message vide */
+p.empty {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 2rem;
+  font-weight: 500;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .role-permissions-container {
+    padding: 1.5rem;
+  }
+
+  .permissions-table th,
+  .permissions-table td {
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+
+  .save-btn {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+/*Si state est true → toutes les cases sont cochées.*/
+/* 🌐 Groupe de boutons Full / Clear */
+.bulk-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+/* ✅ Full Access */
+.full-btn {
+  background-color: #16a34a;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.3rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.full-btn:hover {
+  background-color: #15803d;
+  transform: translateY(-2px);
+}
+
+/* ❌ Clear All */
+.clear-btn {
+  background-color: #ef4444;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.3rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.clear-btn:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+}

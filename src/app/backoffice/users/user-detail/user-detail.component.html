@@ -1,0 +1,53 @@
+<div class="user-detail-container" *ngIf="!loading && user">
+  <div class="header">
+    <button class="back-btn" (click)="goBack()">↩️ Retour</button>
+    <h2>👤 Détails de l'utilisateur</h2>
+  </div>
+
+  <div class="card">
+    <div class="card-row">
+      <span class="label">🆔 ID :</span>
+      <span class="value">{{ user.id }}</span>
+    </div>
+
+    <div class="card-row">
+      <span class="label">👤 Nom d'utilisateur :</span>
+      <span class="value">{{ user.username }}</span>
+    </div>
+
+    <div class="card-row">
+      <span class="label">📧 Email :</span>
+      <span class="value">{{ user.email }}</span>
+    </div>
+
+    <div class="card-row">
+      <span class="label">✅ Email confirmé :</span>
+      <span class="value" [class.ok]="user.emailConfirmed" [class.ko]="!user.emailConfirmed">
+        {{ user.emailConfirmed ? 'Oui' : 'Non' }}
+      </span>
+    </div>
+
+    <div class="card-row">
+      <span class="label">🏢 Employé associé :</span>
+      <span class="value">{{ user.staffFullName || 'Non attribué' }}</span>
+    </div>
+
+    <div class="card-row">
+      <span class="label">🔑 Rôle :</span>
+      <span class="value">{{ user.roleName }}</span>
+    </div>
+
+    <div class="card-row">
+      <span class="label">⚙️ Statut :</span>
+      <span class="value" [ngClass]="{
+        'active': user.status === 'Active',
+        'inactive': user.status === 'Inactive'
+      }">
+        {{ user.status }}
+      </span>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="loading" class="loading">⏳ Chargement...</div>
+<p *ngIf="message" class="message">{{ message }}</p>

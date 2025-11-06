@@ -1,0 +1,36 @@
+<h2>Modifier la permission</h2>
+
+<form (ngSubmit)="onSubmit()">
+  <div>
+    <label for="roleId">Rôle :</label>
+    <select id="roleId" [(ngModel)]="formData.roleId" name="roleId" required>
+      <option *ngFor="let role of roles" [value]="role.id">{{ role.name }}</option>
+    </select>
+  </div>
+
+  <div>
+    <label for="moduleId">Module :</label>
+    <select id="moduleId" [(ngModel)]="formData.moduleId" name="moduleId" required>
+      <option *ngFor="let module of modules" [value]="module.id">{{ module.name }}</option>
+    </select>
+  </div>
+
+  <div>
+    <label for="permissions">Droits :</label>
+    <select id="permissions" [(ngModel)]="formData.permissions" name="permissions">
+      <option value="None">Aucun</option>
+      <option value="View">Lecture seule</option>
+      <option value="Add">Ajout</option>
+      <option value="Edit">Modification</option>
+      <option value="Delete">Suppression</option>
+      <option value="FullAccess">Accès complet</option>
+    </select>
+  </div>
+
+  <button type="submit">Enregistrer</button>
+  <button type="button" (click)="goBack()">Retour</button>
+</form>
+
+<div *ngIf="message">
+  <p>{{ message }}</p>
+</div>

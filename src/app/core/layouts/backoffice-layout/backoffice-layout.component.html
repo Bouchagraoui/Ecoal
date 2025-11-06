@@ -1,0 +1,87 @@
+<div class="backoffice-container">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">FO</div>
+      <div>
+        <h1>FlexOffice</h1>
+        <small>Septeo · Admin Dashboard</small>
+      </div>
+    </div>
+
+    <nav>
+            <!-- Dashboard -->
+            <a class="nav-item" routerLink="/backoffice/dashboard" routerLinkActive="active">
+              <div class="ico">🏠</div><div class="label">Dashboard</div>
+            </a>
+
+            <!-- Utilisateurs -->
+            <a class="nav-item" routerLink="/backoffice/users" routerLinkActive="active">
+              <div class="ico">🧑‍💼</div><div class="label">Utilisateurs</div>
+            </a>
+          
+
+            <!-- Sécurité -->
+            <div class="submenu-group">
+              <div class="submenu-label" (click)="toggleSecurity()">
+                <div class="ico">🔒</div><div class="label">Sécurité</div>
+                <div class="arrow" [class.open]="showSecurity">▸</div>
+              </div>
+              <div class="submenu" *ngIf="showSecurity">
+                <a routerLink="/backoffice/security/roles">🎭 Rôles</a>
+                 <a routerLink="/backoffice/security/role-permissions">🧩 RolePermissions</a>
+              </div>
+            </div>
+
+            <!-- Paramètres -->
+            <div class="submenu-group">
+              <div class="submenu-label" (click)="toggleSettings()">
+                <div class="ico">⚙️</div><div class="label">Paramètres</div>
+                <div class="arrow" [class.open]="showSettings">▸</div>
+              </div>
+              <div class="submenu" *ngIf="showSettings">
+                 <a routerLink="/backoffice/settings/profile">👤 Mon profil</a>
+                 <a routerLink="/backoffice/settings/change-password">🔐 Changer mot de passe</a>
+                
+              </div>
+            </div>
+
+            <a class="nav-item" (click)="logout()">
+              <div class="ico">🚪</div><div class="label">Déconnexion</div>
+            </a>
+</nav>
+
+
+    <div class="sidebar-footer">
+      <div class="profile">
+        <div class="profile-box">
+          <div class="avatar">A</div>
+          <div>
+            <div class="profile-name">{{ user?.username || 'Anis Bouc' }}</div>
+            <div class="profile-role">Admin</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="content">
+    <div class="topbar">
+      <label class="menu-btn" for="sidebar-mobile-toggle">
+        <span>☰</span><span class="menu-text">Menu</span>
+      </label>
+
+      <div class="welcome">
+        <span>Bienvenue</span>
+        <span class="user-dot"></span>
+        <div class="avatar-top">{{ user?.username?.charAt(0) || 'A' }}</div>
+      </div>
+    </div>
+
+    <section class="main-section">
+      <h3 *ngIf="user">Bienvenue, {{ user.username }} 👋</h3>
+      <router-outlet></router-outlet>
+    </section>
+  </main>
+</div>

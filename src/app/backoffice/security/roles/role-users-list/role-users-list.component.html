@@ -1,0 +1,22 @@
+<div class="role-users-container" *ngIf="!loading">
+  <div class="header">
+    <button class="back-btn" (click)="goBack()">↩️ Retour</button>
+    <h2>👥 Utilisateurs du rôle : {{ role?.name || '—' }}</h2>
+  </div>
+
+  <div *ngIf="message" class="message">{{ message }}</div>
+
+  <div *ngIf="filteredUsers.length > 0; else noUsers">
+    <div class="user-card" *ngFor="let user of filteredUsers">
+      <h3>👤 {{ user.staffFullName }}</h3>
+      <p><strong>Email :</strong> {{ user.email }}</p>
+      <p><strong>Statut :</strong> {{ user.status }}</p>
+    </div>
+  </div>
+
+  <ng-template #noUsers>
+    <p class="empty">Aucun utilisateur associé à ce rôle.</p>
+  </ng-template>
+</div>
+
+<div *ngIf="loading" class="loading">⏳ Chargement des utilisateurs...</div>

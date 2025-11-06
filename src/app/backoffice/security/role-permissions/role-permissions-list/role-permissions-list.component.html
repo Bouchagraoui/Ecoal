@@ -1,0 +1,47 @@
+<div class="role-permissions-container">
+  <h2>🧩 User Role Assignment</h2>
+
+  <div class="form-group">
+    <label for="role">Select User Role*</label>
+    <select id="role" [(ngModel)]="selectedRoleId" (change)="onRoleChange()" required>
+      <option value="">-- Choose a role --</option>
+      <option *ngFor="let role of roles" [value]="role.id">{{ role.name }}</option>
+    </select>
+  </div>
+
+  <div *ngIf="loading" class="loading">⏳ {{ message }}</div>
+  <div *ngIf="message && !loading" class="message">{{ message }}</div>
+
+  <div *ngIf="!loading && matrix">
+    <!-- ✅ Bouton pour tout cocher/décocher -->
+    <div class="bulk-actions">
+      <button class="full-btn" (click)="toggleAll(true)">✅ Full Access</button>
+      <button class="clear-btn" (click)="toggleAll(false)">❌ Clear All</button>
+    </div>
+
+    <table class="permissions-table">
+      <thead>
+        <tr>
+          <th>Menu Name</th>
+          <th>Have View</th>
+          <th>Have Add</th>
+          <th>Have Edit</th>
+          <th>Have Delete</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let row of matrix.rows">
+          <td>{{ row.moduleName }}</td>
+          <td><input type="checkbox" [(ngModel)]="row.haveView" /></td>
+          <td><input type="checkbox" [(ngModel)]="row.haveAdd" /></td>
+          <td><input type="checkbox" [(ngModel)]="row.haveEdit" /></td>
+          <td><input type="checkbox" [(ngModel)]="row.haveDelete" /></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <button class="save-btn" (click)="save()">💾 Save</button>
+  </div>
+
+  <p *ngIf="!loading && !matrix">Veuillez sélectionner un rôle pour afficher les permissions.</p>
+</div>

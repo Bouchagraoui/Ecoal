@@ -1,0 +1,32 @@
+<div *ngIf="!loading && permission">
+  <h2>Détails de la permission</h2>
+
+  <div>
+    <h3>Rôle associé</h3>
+    <p><strong>ID :</strong> {{ permission.roleId }}</p>
+    <p><strong>Nom :</strong> {{ permission.roleName || '—' }}</p>
+  </div>
+
+  <div>
+    <h3>Module</h3>
+    <p><strong>ID :</strong> {{ permission.moduleId }}</p>
+    <p><strong>Code :</strong> {{ permission.moduleCode }}</p>
+    <p><strong>Nom :</strong> {{ permission.moduleName }}</p>
+  </div>
+
+  <div>
+    <h3>Droit accordé</h3>
+    <p><strong>Permissions :</strong> {{ permission.permissions }}</p>
+  </div>
+
+  <div>
+    <button (click)="goBack()">Retour</button>
+    <button [routerLink]="['/backoffice/security/role-permissions/edit', permission.id]">Modifier</button>
+  </div>
+
+  <p *ngIf="message">{{ message }}</p>
+</div>
+
+<div *ngIf="loading">
+  <p>Chargement des informations...</p>
+</div>

@@ -1,0 +1,197 @@
+/* === Section Hero === */
+.hero {
+  position: relative;
+  background: linear-gradient(135deg, #ff6136, #ff8a5a);
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* === Bouton Login en haut à droite === */
+.login-top {
+  position: absolute;
+  top: 25px;
+  right: 40px;
+}
+
+/* === Bouton Login === */
+.btn-login {
+  background-color: #ffffff;
+  color: #ff6136;
+  border: 2px solid #ff6136;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: #ff8a5a;
+  color: white;
+}
+
+/* === Contenu central du Hero === */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.highlight {
+  color: #ffffff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* === Bouton principal === */
+.btn-primary {
+  background-color: #ffffff;
+  color: #ff6136;
+  border: none;
+  padding: 12px 24px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #ff8a5a;
+  color: white;
+}
+
+/* === Section Services === */
+.services {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+}
+
+.services h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.service-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.service-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 25px;
+  width: 280px;
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #ff6136;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+/* === Footer === */
+.footer {
+  background-color: #2c2c2c;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
+/* === Responsive Design === */
+
+/* Tablettes (max 992px) */
+@media (max-width: 992px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+
+  .login-top {
+    right: 20px;
+  }
+}
+
+/* Mobiles (max 768px) */
+@media (max-width: 768px) {
+  .hero {
+    padding: 100px 15px;
+  }
+
+  /* Le bouton Login passe au centre en haut */
+  .login-top {
+    position: static;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .btn-login {
+    border: 1px solid #fff;
+    color: #ff6136;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .btn-primary {
+    padding: 10px 20px;
+  }
+}
+
+/* Très petits écrans (max 480px) */
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .btn-login {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .btn-primary {
+    font-size: 0.9rem;
+  }
+}

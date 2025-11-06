@@ -1,0 +1,95 @@
+.user-detail-container {
+  background: #f7f9fc;
+  padding: 25px 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 0 auto;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.header h2 {
+  color: #2e3862;
+  font-weight: 600;
+}
+
+.back-btn {
+  background: #2e3862;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #1c2450;
+}
+
+/* 💳 Carte de détails */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px 25px;
+  border: 1px solid #ddd;
+}
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.label {
+  font-weight: 500;
+  color: #2e3862;
+}
+
+.value {
+  font-weight: 400;
+  color: #333;
+}
+
+/* 🟢 Statuts visuels */
+.value.active {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.value.inactive {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.ok {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.ko {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+/* 💬 Messages */
+.message {
+  text-align: center;
+  margin-top: 10px;
+  color: #e74c3c;
+  font-weight: 500;
+}
+
+.loading {
+  text-align: center;
+  font-weight: 600;
+  color: #ff6136;
+}

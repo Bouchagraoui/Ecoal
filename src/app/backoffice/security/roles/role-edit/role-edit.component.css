@@ -1,0 +1,94 @@
+.role-edit-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+  color: #2e3862;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  color: #2e3862;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #ff6136;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+button[type='submit'] {
+  background: linear-gradient(90deg, #ff6136, #ff8a5a);
+  color: white;
+}
+
+button[type='submit']:hover {
+  background: #ff8a5a;
+}
+
+.cancel-btn {
+  background: #2e3862;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background: #3f4a75;
+}
+
+.message {
+  text-align: center;
+  margin-top: 15px;
+  color: #2e3862;
+  font-weight: 500;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 10px;
+  color: #ff6136;
+}

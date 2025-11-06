@@ -1,0 +1,107 @@
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff6136, #ff8a5a, #5a76ff);
+  font-family: "Poppins", sans-serif;
+}
+
+.login-card {
+  background-color: #fff;
+  padding: 2.5rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 380px;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+h2 {
+  margin-bottom: 0.3rem;
+  color: #2e3862;
+}
+
+p {
+  margin-bottom: 1.8rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 1.3rem;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  color: #2e3862;
+  margin-bottom: 0.4rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #ff6136;
+  box-shadow: 0 0 5px rgba(255, 97, 54, 0.4);
+}
+
+.btn-login {
+  width: 100%;
+  background: linear-gradient(90deg, #ff6136, #ff8a5a);
+  border: none;
+  color: white;
+  padding: 0.9rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background: linear-gradient(90deg, #ff8a5a, #ff6136);
+  transform: translateY(-2px);
+}
+
+.footer-text {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.footer-text a {
+  color: #5a76ff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: #e63946;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

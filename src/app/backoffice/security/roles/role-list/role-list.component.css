@@ -1,0 +1,175 @@
+.role-list-container {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 1100px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  font-family: 'Poppins', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.header h2 {
+  font-size: 1.6rem;
+  color: #2e3862;
+  font-weight: 600;
+}
+
+.actions button {
+  margin-left: 10px;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.add-btn {
+  background: linear-gradient(90deg, #ff6136, #ff8a5a);
+  color: white;
+}
+
+.add-btn:hover {
+  background: #ff8a5a;
+}
+
+.refresh-btn {
+  background: #2e3862;
+  color: white;
+}
+
+.refresh-btn:hover {
+  background: #3f4a75;
+}
+
+/* 🔹 Grille des rôles */
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* 🔸 Carte d’un rôle */
+.role-card {
+  background: #fafafa;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.role-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(46, 56, 98, 0.15);
+}
+
+.role-info h3 {
+  color: #2e3862;
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.role-info p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.role-info strong {
+  color: #2e3862;
+}
+
+.view-users-btn {
+  background: #ff6136;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.view-users-btn:hover {
+  background: #ff8a5a;
+}
+
+/* 🔸 Actions */
+.role-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.role-actions button {
+  flex: 1;
+  margin: 0 3px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.detail-btn {
+  background: #2e3862;
+  color: #fff;
+}
+
+.detail-btn:hover {
+  background: #3f4a75;
+}
+
+.edit-btn {
+  background: #007bff;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #339cff;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
+
+/* ⚠️ États */
+.loading,
+.message,
+.empty {
+  text-align: center;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.loading {
+  color: #2e3862;
+}
+
+.message {
+  color: #ff6136;
+}
+
+.empty {
+  color: #666;
+  font-style: italic;
+}

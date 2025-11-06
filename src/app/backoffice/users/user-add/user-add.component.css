@@ -1,0 +1,229 @@
+/* 🌟 Container principal */
+.user-add-container {
+  max-width: 650px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(46, 56, 98, 0.1);
+  font-family: "Poppins", sans-serif;
+  color: #2e3862;
+}
+
+/* 🧭 Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2e3862;
+}
+
+.back-btn {
+  background-color: transparent;
+  border: none;
+  color: #2e3862;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.back-btn:hover {
+  transform: translateX(-5px);
+  color: #ff6136;
+}
+
+/* 🧩 Formulaire */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* 🎯 Groupes */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #2e3862;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 12px;
+  border: 1.5px solid #dcdfe6;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #ff6136;
+  box-shadow: 0 0 4px rgba(255, 97, 54, 0.3);
+}
+
+/* 🧾 Placeholder */
+input::placeholder {
+  color: #b0b3b8;
+}
+
+/* 🟢 Boutons */
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.save-btn,
+.cancel-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* 💾 Enregistrer */
+.save-btn {
+  background: linear-gradient(90deg, #ff6136, #ff8a5a);
+  color: white;
+}
+
+.save-btn:hover {
+  background: linear-gradient(90deg, #ff8a5a, #ff6136);
+  transform: translateY(-2px);
+}
+
+/* ❌ Annuler */
+.cancel-btn {
+  background-color: #e5e7eb;
+  color: #2e3862;
+}
+
+.cancel-btn:hover {
+  background-color: #d1d5db;
+  transform: translateY(-2px);
+}
+
+/* ✅ Message */
+.message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 500;
+  color: #2e3862;
+}
+
+/* 🔄 Loading */
+.loading {
+  text-align: center;
+  font-weight: 600;
+  color: #ff6136;
+  margin-top: 25px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .user-add-container {
+    padding: 20px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .save-btn,
+  .cancel-btn {
+    width: 100%;
+  }
+}
+/**/
+.input-select {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-select-field {
+  width: 100%;
+  padding: 10px 36px 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: all 0.2s ease-in-out;
+  appearance: none; /* cache le style natif */
+  font-family: 'Poppins', sans-serif;
+}
+
+.input-select-field:focus {
+  outline: none;
+  border-color: #2E3862;
+  box-shadow: 0 0 0 3px rgba(46, 56, 98, 0.15);
+}
+
+.arrow {
+  position: absolute;
+  right: 10px;
+  color: #2E3862;
+  pointer-events: none;
+  font-size: 13px;
+}
+.manual-input {
+  margin-top: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+}
+/* recher*/
+.search-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  color: #888;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+.manual-input {
+  width: 100%;
+  padding: 10px 12px 10px 38px;
+  border: 1.8px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.2s ease-in-out;
+}
+
+.manual-input::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.manual-input:focus {
+  outline: none;
+  border-color: #2E3862;
+  box-shadow: 0 0 6px rgba(46, 56, 98, 0.2);
+}

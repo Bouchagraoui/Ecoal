@@ -1,0 +1,49 @@
+<div class="role-list-container">
+  <div class="header">
+    <h2>👥 Liste des Rôles</h2>
+
+    <div class="actions">
+      <button class="add-btn" (click)="goToAdd()">➕ Ajouter</button>
+      <button class="refresh-btn" (click)="refresh()">🔄 Rafraîchir</button>
+    </div>
+  </div>
+
+  <!-- ⏳ Chargement -->
+  <div *ngIf="loading" class="loading">⏳ Chargement des rôles...</div>
+  <div *ngIf="message && !loading" class="message">{{ message }}</div>
+
+  <!-- 🧩 Liste des rôles -->
+  <div *ngIf="!loading && roles.length > 0" class="roles-grid">
+    <div class="role-card" *ngFor="let role of roles">
+      <div class="role-info">
+        <h3>🧩 {{ role.name }}</h3>
+        <p><strong>Description :</strong> {{ role.description || '—' }}</p>
+          <p>
+            <strong>👥 Utilisateurs associés :</strong>
+            {{ roleUsers[role.id].length || 0 }}
+            {{ (roleUsers[role.id].length || 0) === 1 ? 'utilisateur' : 'utilisateurs' }}
+          </p>
+
+        
+       <!-- <p>
+          <strong>👥 Utilisateurs associés :</strong>
+          {{ roleUsers[role.id]?.length || 0 }}
+          {{ (roleUsers[role.id]?.length || 0) === 1 ? 'utilisateur' : 'utilisateurs' }}
+        </p>
+        <p><strong>Utilisateurs :</strong> {{ role.userIds?.length || 0 }}</p>  -->  
+        <!-- 🔘 Bouton pour afficher les utilisateurs -->
+        <button class="view-users-btn" (click)="viewUsers(role.id)">
+          👀 Voir les utilisateurs
+        </button>
+      </div>
+
+      <div class="role-actions">
+        <button class="detail-btn" (click)="viewRole(role.id)">🔍 Détails</button>
+        <button class="edit-btn" (click)="editRole(role.id)">✏️ Modifier</button>
+        <button class="delete-btn" (click)="deleteRole(role.id)">🗑️ Supprimer</button>
+      </div>
+    </div>
+  </div>
+
+  <p *ngIf="!loading && roles.length === 0" class="empty">Aucun rôle trouvé.</p>
+</div>

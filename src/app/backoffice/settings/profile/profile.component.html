@@ -1,0 +1,13 @@
+<div class="profile-container">
+  <h2>👤 Mon Profil</h2>
+
+  <div *ngIf="loading" class="loading">⏳ Chargement...</div>
+  <div *ngIf="message && !loading" class="message">{{ message }}</div>
+
+  <div *ngIf="!loading && user" class="profile-card">
+    <p><strong>🧩 Nom d'utilisateur :</strong> {{ user.username }}</p>
+    <p><strong>📧 Email :</strong> {{ user.email }}</p>
+    <p><strong>🎭 Rôle :</strong> {{ user.roleName || 'Non spécifié' }}</p>
+    <p><strong>📅 Statut :</strong> {{ user.status || 'Actif' }}</p>
+  </div>
+</div>

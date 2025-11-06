@@ -1,0 +1,41 @@
+<div class="role-detail-container" *ngIf="!loading && role">
+  <div class="header">
+    <button class="back-btn" (click)="goBack()">↩️ Retour</button>
+    <h2>🧩 Détails du Rôle</h2>
+  </div>
+
+  <div class="card">
+    <h3>📘 Informations générales</h3>
+    <p><strong>ID :</strong> {{ role.id }}</p>
+    <p><strong>Nom :</strong> {{ role.name }}</p>
+    <p><strong>Description :</strong> {{ role.description || '—' }}</p>
+  </div>
+
+  <div class="card">
+    <h3>👥 Utilisateurs associés</h3>
+
+    <p>
+      Total :
+      <strong>{{ roleUsers.length }}</strong>
+      {{ roleUsers.length === 1 ? 'utilisateur' : 'utilisateurs' }}
+    </p>
+
+    <ul *ngIf="roleUsers.length > 0; else noUsers">
+      <li *ngFor="let user of roleUsers">
+        👤 {{ user.staffFullName }} – <small>{{ user.email }}</small>
+      </li>
+    </ul>
+
+    <ng-template #noUsers>
+      <p>⚠️ Aucun utilisateur associé à ce rôle.</p>
+    </ng-template>
+  </div>
+
+  <div class="actions">
+    <button class="edit-btn" (click)="editRole()">✏️ Modifier</button>
+  </div>
+
+  <p class="message">{{ message }}</p>
+</div>
+
+<div *ngIf="loading" class="loading">⏳ Chargement des données...</div>
